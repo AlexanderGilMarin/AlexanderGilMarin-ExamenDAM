@@ -1,3 +1,4 @@
+package edu.teamrocket;
 public class deparment {
     public string reactor_control;
     public string security;
